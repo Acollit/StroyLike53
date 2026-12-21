@@ -3,7 +3,7 @@
 Сайт строительной компании: услуги, проекты, этапы работы, квиз и формы заявки.
 
 **Стек:** Gulp, HTML5, SCSS (BEM), JavaScript, WordPress  
-**Репозиторий:** [Acollit/gulp-SNK-Stroy](https://github.com/Acollit/gulp-SNK-Stroy)
+**Репозиторий:** [Acollit/StroyLike53](https://github.com/Acollit/StroyLike53)
 
 ## О проекте
 
